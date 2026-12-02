@@ -41,9 +41,7 @@ Tells you **before you apply** how ready you are for a loan, **why**, and **what
 </td>
 <td width="40%" align="center">
 
-<a href="https://github.com/revaank/kreditly">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=revaank&repo=kreditly&bg_color=22262D&title_color=E6E8EB&text_color=C9CDD3&icon_color=C6F24E&border_color=3A404A&border_radius=16"/>
-</a>
+<a href="https://kreditly.streamlit.app"><img src="./kreditly_card.svg" width="100%" alt="Kreditly"/></a>
 
 </td>
 </tr>
@@ -108,14 +106,14 @@ Operating Systems project: simulates how an OS can cut CPU energy use while stil
 
 <img src="./divider.svg" width="100%"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=revaank&show_icons=true&hide_border=true&bg_color=22262D&title_color=E6E8EB&text_color=C9CDD3&icon_color=C6F24E&rank_icon=github&border_radius=16"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=revaank&layout=compact&hide_border=true&bg_color=22262D&title_color=E6E8EB&text_color=C9CDD3&border_radius=16"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=revaank&background=22262D&ring=C6F24E&fire=E6E8EB&currStreakLabel=E6E8EB&sideLabels=A1A7B0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA1AB&hide_border=true&border_radius=16"/>
 
 <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=revaank&bg_color=22262D&color=A1A7B0&line=E6E8EB&point=C6F24E&area=true&area_color=3A404A&hide_border=true&radius=16"/>
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution details"/>
 
 <img src="./footer.svg" width="100%"/>
 
